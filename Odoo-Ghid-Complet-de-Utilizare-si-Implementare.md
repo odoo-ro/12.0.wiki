@@ -1,43 +1,49 @@
 # Cuprins
 
-Odoo – Ghid complet de utilizare si implementare
-Cuprins	2
-Prefață	4
-Cui îi este adresată această carte	6
-Istoria cărții	7
-Introducere	8
-Ce este ERP?	8
-De ce Odoo?	10
-Cap. II Instalarea Odoo în Windows	12
-Instalarea modulelor	17
-Cap. III  Studiu de caz. Implementarea Odoo  într-o companie	19
-Studiu de caz APAIR, organizatie non-profit	19
-Setări inițiale necesare	21
-Cap IV  Instalarea și funcționarea modulului “Managementul Vânzărilor”	25
-Setarea informațiilor despre companie	34
-Înțelegerea fluxului de lucru a comenzii de vânzare	38
-Cap.V  CRM sau explorarea gestionării relației cu clienții în Odoo	41
-Folosirea CRM ca strategie de afaceri	41
-Gestionarea experienței clienților	42
-Instalarea și funcționarea aplicației CRM	44
-Setarea manuală a parolei	47
-Urmărirea prospecților (leads) și a oportunităților	48
-Folosirea caracteristicilor de chat din Odoo	52
-Programarea unui apel telefonic	54
-Negocierea vânzării	55
-Cap.VI   Contabilitate și finanțe	59
-Instalarea modulului de contabilitate și finanțe	59
-Urmărirea tranzacțiilor contabile în urma procesului de vânzări	61
-Implementarea taxelor	64
-Setarea propriilor conturi	66
-Configurarea anului și a perioadelor fiscale	67
-Cap.VII   MRP – Planificarea resurselor de producție	68
-Fabricare produsului	68
-Livrarea comenzilor	68
-Instalarea modulului de planificare a resurselor de producție – MRP	69
-Alcătuirea listei de materii prime	70
-Confirmarea producției	71
-Analiza inventarului	72
+ Odoo – Ghid complet de utilizare si implementare
+ Cuprins
+ Prefață
+ Cui îi este adresată această carte
+ Istoria cărții
+ Introducere
+ Ce este ERP?
+ De ce Odoo?
+
+ Cap. II Instalarea Odoo în Windows
+ Instalarea modulelor
+ 
+ Cap. III  Studiu de caz. Implementarea Odoo  într-o companie
+ Studiu de caz APAIR, organizatie non-profit
+ Setări inițiale necesare
+
+ Cap IV  Instalarea și funcționarea modulului “Managementul Vânzărilor”
+ Setarea informațiilor despre companie
+ Înțelegerea fluxului de lucru a comenzii de vânzare
+
+ Cap.V  CRM sau explorarea gestionării relației cu clienții în Odoo
+ Folosirea CRM ca strategie de afaceri
+ Gestionarea experienței clienților
+ Instalarea și funcționarea aplicației CRM
+ Setarea manuală a parolei
+ Urmărirea prospecților (leads) și a oportunităților
+ Folosirea caracteristicilor de chat din Odoo
+ Programarea unui apel telefonic
+ Negocierea vanzării
+
+ Cap.VI   Contabilitate și finante
+ Instalarea modulului de contabilitate și finante
+ Urmărirea tranzacțiilor contabile în urma procesului de vânzări
+ Implementarea taxelor
+ Setarea propriilor conturi
+ Configurarea anului și a perioadelor fiscale
+
+ Cap.VII   MRP – Planificarea resurselor de producție
+ Fabricare produsului
+ Livrarea comenzilor
+ Instalarea modulului de planificare a resurselor de producție – MRP
+ Alcătuirea listei de materii prime
+ Confirmarea producției	
+ Analiza inventarului
 Gestionarea procesului de producție	73
 Crearea unui centru de lucru	73
 Crearea ordinii de producție	75
