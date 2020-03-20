@@ -1,13 +1,13 @@
 # Cuprins
 
- Odoo – Ghid complet de utilizare si implementare
- Cuprins
- Prefață
- Cui îi este adresată această carte
- Istoria cărții
- Introducere
- Ce este ERP?
- De ce Odoo?
+ ## Odoo – Ghid complet de utilizare si implementare
+*  Cuprins
+*  Prefață
+*  Cui îi este adresată această carte
+*  Istoria cărții
+*  Introducere
+*  Ce este ERP?
+*  De ce Odoo?
 
  Cap. II Instalarea Odoo în Windows
  Instalarea modulelor
