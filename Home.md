@@ -4,4 +4,4 @@
 
 ## Carte
 
-Dezvoltarea unei carti numite Ghid complet de utilizare si implementare Odoo v12
+Odoo - Ghid complet de utilizare si implementare
