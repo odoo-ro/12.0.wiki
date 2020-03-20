@@ -1,5 +1,6 @@
-# Cuprins
+# Odoo Ghid Complet de Utilizare si Implementare
 
+ ## Cuprins
  ## Odoo – Ghid complet de utilizare si implementare
 
 Cuprins
