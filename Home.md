@@ -5,3 +5,6 @@
 ## Carte
 
 Odoo - Ghid complet de utilizare si implementare
+
+https://github.com/Tecnativa/doodba
+https://github.com/Yenthe666/InstallScript
